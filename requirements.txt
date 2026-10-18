@@ -1,4 +1,13 @@
-google-api-python-client
-google-auth-httplib2
-google-auth-oauthlib
-pytz
+# Runtime dependencies for the Gmail filter (src/).
+# scikit-learn must match the version the model was trained with, or the
+# saved pipeline may fail to load. Retrain the model after upgrading it.
+beautifulsoup4==4.15.0
+google-api-python-client==2.200.0
+google-auth==2.59.1
+google-auth-httplib2==0.4.3
+google-auth-oauthlib==1.5.0
+joblib==1.6.0
+numpy==2.5.3
+scikit-learn==1.9.1
+scipy==1.18.1
+tzdata==2026.4
